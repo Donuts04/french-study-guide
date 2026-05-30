@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Livre de Français</title>
+  <link rel="stylesheet" href="french_study_guide.css">
+</head>
+
+<body>
+
+  <button class="responsive-menu-btn" onclick="toggleMenu()">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </button>
+
+  <div class="app-container">
+    <aside class="sidebar" id="sidebar">
+      <h1>🇫🇷 Mon Livre</h1>
+
+      <a class="nav-item" href="french_study_guide.html">
+        <div class="nav-icon ch1-icon">1</div>
+        <span>Se présenter</span>
+      </a>
+      <a class="nav-item" href="nationalites_pays.html">
+        <div class="nav-icon ch2-icon">2</div>
+        <span>Nationalités & pays</span>
+      </a>
+      <a class="nav-item" href="grammaire.html">
+        <div class="nav-icon ch3-icon">3</div>
+        <span>Grammaire</span>
+      </a>
+      <a class="nav-item" href="nombres_dates.html">
+        <div class="nav-icon ch4-icon">4</div>
+        <span>Nombres & dates</span>
+      </a>
+      <a class="nav-item" href="classe_salutations.html">
+        <div class="nav-icon ch5-icon">5</div>
+        <span>Classe & salutations</span>
+      </a>
+      <a class="nav-item" href="questions_identite.html">
+        <div class="nav-icon ch6-icon">6</div>
+        <span>Questions & identité</span>
+      </a>
+      <a class="nav-item" href="personnes.html">
+        <div class="nav-icon ch7-icon">7</div>
+        <span>Personnes</span>
+      </a>
+      <a class="nav-item" href="demandes_prix.html">
+        <div class="nav-icon ch8-icon">8</div>
+        <span>Demandes & prix</span>
+      </a>
+      <a class="nav-item active" href="reves_etudes.html">
+        <div class="nav-icon ch9-icon">9</div>
+        <span>Rêves & études</span>
+      </a>
+      <a class="nav-item" href="worksheets.html">
+        <div class="nav-icon ch10-icon">10</div>
+        <span>Worksheets</span>
+      </a>
+    </aside>
+
+    <main class="main-content" onclick="closeMenuIfOpen()">
+      <section id="ch9" class="chapter-section active">
+        <div class="header-banner ch9-bg">
+          <h2>Rêves, passions et études (Dreams, passions and studies)</h2>
+          <p>Chapitre 9 • Checklist 22, 23 + presentation</p>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Les études (Studies / majors)</h3>
+          <div class="grid-2 study-grid">
+            <div class="mini-card"><div class="top">L'informatique</div><div class="bottom">J'étudie l'informatique.</div></div>
+            <div class="mini-card"><div class="top">L'intelligence artificielle</div><div class="bottom">J'étudie l'intelligence artificielle.</div></div>
+            <div class="mini-card"><div class="top">L'architecture</div><div class="bottom">J'étudie l'architecture.</div></div>
+            <div class="mini-card"><div class="top">La cybersécurité</div><div class="bottom">J'étudie la cybersécurité.</div></div>
+            <div class="mini-card"><div class="top">Le génie mécanique</div><div class="bottom">J'étudie le génie mécanique.</div></div>
+            <div class="mini-card"><div class="top">Le génie industriel</div><div class="bottom">J'étudie le génie industriel.</div></div>
+            <div class="mini-card"><div class="top">Le génie électrique</div><div class="bottom">J'étudie le génie électrique.</div></div>
+            <div class="mini-card"><div class="top">Le génie énergétique</div><div class="bottom">J'étudie le génie énergétique.</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Matières et spécialité (Subjects and major)</h3>
+          <div class="grid-3">
+            <div class="mini-card"><div class="top">Les sciences politiques</div><div class="bottom">political science</div></div>
+            <div class="mini-card"><div class="top">Le commerce international</div><div class="bottom">international business</div></div>
+            <div class="mini-card"><div class="top">La littérature</div><div class="bottom">literature</div></div>
+            <div class="mini-card"><div class="top">La médecine</div><div class="bottom">medicine</div></div>
+            <div class="mini-card"><div class="top">Les langues</div><div class="bottom">languages</div></div>
+            <div class="mini-card"><div class="top">L'économie</div><div class="bottom">economics</div></div>
+          </div>
+          <div class="class-note"><strong>Useful questions:</strong><span>Quelles matières étudiez-vous ? = What subjects do you study? Quelle est votre matière préférée ? = What is your favorite subject? Quelle est votre spécialité ? = What is your major?</span></div>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Exprimer une passion (Talking about a passion)</h3>
+          <ul class="item-list">
+            <li><span class="fr-text">Ma passion, c'est l'informatique.</span><span class="en-text">My passion is computer science.</span></li>
+            <li><span class="fr-text">J'ai une passion.</span><span class="en-text">I have a passion.</span></li>
+            <li><span class="fr-text">Je suis passionné(e) par l'intelligence artificielle.</span><span class="en-text">I am passionate about AI.</span></li>
+            <li><span class="fr-text">J'adore l'architecture.</span><span class="en-text">I love architecture.</span></li>
+            <li><span class="fr-text">J'aime beaucoup la cybersécurité.</span><span class="en-text">I really like cybersecurity.</span></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Exprimer un rêve (Talking about a dream)</h3>
+          <div class="formula">
+            <span class="f-pill f-sub">Je rêve de</span>
+            <span style="color:#94a3b8; font-weight:bold;">+</span>
+            <span class="f-pill f-verb">infinitive verb</span>
+          </div>
+          <ul class="item-list">
+            <li><span class="fr-text">Je rêve de visiter la France.</span><span class="en-text">I dream of visiting France.</span></li>
+            <li><span class="fr-text">Je rêve de voyager en Europe.</span><span class="en-text">I dream of traveling in Europe.</span></li>
+            <li><span class="fr-text">Je rêve d'étudier en France.</span><span class="en-text">I dream of studying in France.</span></li>
+            <li><span class="fr-text">Je rêve de devenir ingénieur.</span><span class="en-text">I dream of becoming an engineer.</span></li>
+          </ul>
+        </div>
+
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('sidebar').classList.toggle('open');
+    }
+
+    function closeMenuIfOpen() {
+      if (window.innerWidth <= 768) {
+        document.getElementById('sidebar').classList.remove('open');
+      }
+    }
+  </script>
+</body>
+
+</html>

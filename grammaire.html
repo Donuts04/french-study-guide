@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Livre de Français</title>
+  <link rel="stylesheet" href="french_study_guide.css">
+</head>
+
+<body>
+
+  <button class="responsive-menu-btn" onclick="toggleMenu()">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </button>
+
+  <div class="app-container">
+    <aside class="sidebar" id="sidebar">
+      <h1>🇫🇷 Mon Livre</h1>
+
+      <a class="nav-item" href="french_study_guide.html">
+        <div class="nav-icon ch1-icon">1</div>
+        <span>Se présenter</span>
+      </a>
+      <a class="nav-item" href="nationalites_pays.html">
+        <div class="nav-icon ch2-icon">2</div>
+        <span>Nationalités & pays</span>
+      </a>
+      <a class="nav-item active" href="grammaire.html">
+        <div class="nav-icon ch3-icon">3</div>
+        <span>Grammaire</span>
+      </a>
+      <a class="nav-item" href="nombres_dates.html">
+        <div class="nav-icon ch4-icon">4</div>
+        <span>Nombres & dates</span>
+      </a>
+      <a class="nav-item" href="classe_salutations.html">
+        <div class="nav-icon ch5-icon">5</div>
+        <span>Classe & salutations</span>
+      </a>
+      <a class="nav-item" href="questions_identite.html">
+        <div class="nav-icon ch6-icon">6</div>
+        <span>Questions & identité</span>
+      </a>
+      <a class="nav-item" href="personnes.html">
+        <div class="nav-icon ch7-icon">7</div>
+        <span>Personnes</span>
+      </a>
+      <a class="nav-item" href="demandes_prix.html">
+        <div class="nav-icon ch8-icon">8</div>
+        <span>Demandes & prix</span>
+      </a>
+      <a class="nav-item" href="reves_etudes.html">
+        <div class="nav-icon ch9-icon">9</div>
+        <span>Rêves & études</span>
+      </a>
+      <a class="nav-item" href="worksheets.html">
+        <div class="nav-icon ch10-icon">10</div>
+        <span>Worksheets</span>
+      </a>
+    </aside>
+
+    <main class="main-content" onclick="closeMenuIfOpen()">
+      <section id="ch3" class="chapter-section active">
+        <div class="header-banner ch3-bg">
+          <h2>Grammaire (Grammar)</h2>
+          <p>Chapitre 3 • Checklist 3, 4, 10, 11, 20</p>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Le verbe Être (The verb “to be”)</h3>
+          <table class="styled-table compact-table">
+            <tbody>
+              <tr><td class="pronoun">Je</td><td class="verb-bold">suis</td><td>Je suis étudiant(e).</td></tr>
+              <tr><td class="pronoun">Tu</td><td class="verb-bold">es</td><td>Tu es jordanien(ne).</td></tr>
+              <tr><td class="pronoun">Il / Elle</td><td class="verb-bold">est</td><td>Elle est intelligente.</td></tr>
+              <tr><td class="pronoun">Nous</td><td class="verb-bold">sommes</td><td>Nous sommes amis.</td></tr>
+              <tr><td class="pronoun">Vous</td><td class="verb-bold">êtes</td><td>Vous êtes professeur.</td></tr>
+              <tr><td class="pronoun">Ils / Elles</td><td class="verb-bold">sont</td><td>Ils sont français.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Les verbes du premier groupe (-er) (First-group verbs)</h3>
+          <p style="margin-bottom:1.5rem; color:var(--text-secondary);">To conjugate: remove <b>-er</b>, then add the correct ending.</p>
+          <table class="styled-table">
+            <thead>
+              <tr><th>Pronoun</th><th>Ending</th><th>Example with parler</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="pronoun">Je</td><td><span class="badge badge-primary">-e</span></td><td>je parle</td></tr>
+              <tr><td class="pronoun">Tu</td><td><span class="badge badge-primary">-es</span></td><td>tu parles</td></tr>
+              <tr><td class="pronoun">Il / Elle</td><td><span class="badge badge-primary">-e</span></td><td>il parle</td></tr>
+              <tr><td class="pronoun">Nous</td><td><span class="badge badge-primary">-ons</span></td><td>nous parlons</td></tr>
+              <tr><td class="pronoun">Vous</td><td><span class="badge badge-primary">-ez</span></td><td>vous parlez</td></tr>
+              <tr><td class="pronoun">Ils / Elles</td><td><span class="badge badge-primary">-ent</span></td><td>ils parlent</td></tr>
+            </tbody>
+          </table>
+          <div class="class-note">
+            <strong>Pronunciation note:</strong>
+            <span>For regular -er verbs, je, tu, il, elle, ils and elles often sound the same. Nous and vous sound clearly different.</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Verbes vus en classe (Verbs from class)</h3>
+          <div class="grid-4">
+            <div class="mini-card"><div class="top">parler</div><div class="bottom">to speak</div></div>
+            <div class="mini-card"><div class="top">écouter</div><div class="bottom">to listen</div></div>
+            <div class="mini-card"><div class="top">regarder</div><div class="bottom">to watch</div></div>
+            <div class="mini-card"><div class="top">manger</div><div class="bottom">to eat</div></div>
+            <div class="mini-card"><div class="top">jouer</div><div class="bottom">to play</div></div>
+            <div class="mini-card"><div class="top">visiter</div><div class="bottom">to visit</div></div>
+            <div class="mini-card"><div class="top">voyager</div><div class="bottom">to travel</div></div>
+            <div class="mini-card"><div class="top">aimer</div><div class="bottom">to like</div></div>
+            <div class="mini-card"><div class="top">adorer</div><div class="bottom">to love</div></div>
+            <div class="mini-card"><div class="top">détester</div><div class="bottom">to hate</div></div>
+            <div class="mini-card"><div class="top">travailler</div><div class="bottom">to work</div></div>
+            <div class="mini-card"><div class="top">étudier</div><div class="bottom">to study</div></div>
+            <div class="mini-card"><div class="top">habiter</div><div class="bottom">to live</div></div>
+            <div class="mini-card"><div class="top">chanter</div><div class="bottom">to sing</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">S'appeler et se présenter (To be called and to introduce yourself)</h3>
+          <div class="grid-2">
+            <div class="mini-card"><div class="top">Je m'appelle...</div><div class="bottom">My name is...</div></div>
+            <div class="mini-card"><div class="top">Tu t'appelles...</div><div class="bottom">Your name is...</div></div>
+            <div class="mini-card"><div class="top">Il / Elle s'appelle...</div><div class="bottom">His / her name is...</div></div>
+            <div class="mini-card"><div class="top">Je me présente.</div><div class="bottom">I introduce myself.</div></div>
+            <div class="mini-card"><div class="top">Tu te présentes.</div><div class="bottom">You introduce yourself.</div></div>
+            <div class="mini-card"><div class="top">Nous nous présentons.</div><div class="bottom">We introduce ourselves.</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Le verbe Avoir (The verb “to have”)</h3>
+          <table class="styled-table compact-table">
+            <tbody>
+              <tr><td class="pronoun">J'</td><td class="verb-bold">ai</td><td>J'ai 20 ans.</td></tr>
+              <tr><td class="pronoun">Tu</td><td class="verb-bold">as</td><td>Tu as cours ?</td></tr>
+              <tr><td class="pronoun">Il / Elle</td><td class="verb-bold">a</td><td>Il a dix-neuf ans.</td></tr>
+              <tr><td class="pronoun">Nous</td><td class="verb-bold">avons</td><td>Nous avons français.</td></tr>
+              <tr><td class="pronoun">Vous</td><td class="verb-bold">avez</td><td>Vous avez 20 ans.</td></tr>
+              <tr><td class="pronoun">Ils / Elles</td><td class="verb-bold">ont</td><td>Ils ont un rêve.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Être ou Avoir ? (To be or to have?)</h3>
+          <div class="grid-2">
+            <div class="mini-card"><div class="top">Je suis architecte.</div><div class="bottom">profession → être</div></div>
+            <div class="mini-card"><div class="top">Je suis marocain.</div><div class="bottom">nationalité → être</div></div>
+            <div class="mini-card"><div class="top">Il est jeune.</div><div class="bottom">adjectif → être</div></div>
+            <div class="mini-card"><div class="top">J'ai une passion.</div><div class="bottom">possession / information → avoir</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">La négation (Negation)</h3>
+          <div class="formula">
+            <span class="f-pill f-sub">Subject</span>
+            <span style="color:#94a3b8; font-weight:bold;">+</span>
+            <span class="f-pill f-ne">ne / n'</span>
+            <span style="color:#94a3b8; font-weight:bold;">+</span>
+            <span class="f-pill f-verb">verb</span>
+            <span style="color:#94a3b8; font-weight:bold;">+</span>
+            <span class="f-pill f-pas">pas</span>
+          </div>
+          <div class="neg-row"><span class="n-fr">Je <b>ne</b> suis <b>pas</b> française.</span><span class="en-text">I am not French.</span></div>
+          <div class="neg-row"><span class="n-fr">Je <b>n'</b>aime <b>pas</b> la télévision.</span><span class="en-text">I don't like television.</span></div>
+          <div class="neg-row"><span class="n-fr">Je <b>n'</b>ai <b>pas</b> cours le mardi.</span><span class="en-text">I don't have class on Tuesday.</span></div>
+          <div class="neg-row"><span class="n-fr">Je <b>ne</b> travaille <b>pas</b> le week-end.</span><span class="en-text">I don't work on the weekend.</span></div>
+          <div class="neg-row"><span class="n-fr">Ils <b>ne</b> sont <b>pas</b> français.</span><span class="en-text">They are not French.</span></div>
+          <div class="neg-row"><span class="n-fr">Tu parles anglais ou tu <b>ne</b> parles <b>pas</b> anglais ?</span><span class="en-text">Do you speak English or not?</span></div>
+          <div class="class-note"><strong>Vowel rule:</strong><span>Before a vowel, <b>ne</b> becomes <b>n'</b>: je n'aime pas, je n'ai pas.</span></div>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Articles indéfinis (Indefinite articles)</h3>
+          <div class="grid-3">
+            <div class="mini-card"><div class="top">un</div><div class="bottom">un homme, un étudiant</div></div>
+            <div class="mini-card"><div class="top">une</div><div class="bottom">une femme, une étudiante</div></div>
+            <div class="mini-card"><div class="top">des</div><div class="bottom">des étudiants, des réponses</div></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('sidebar').classList.toggle('open');
+    }
+
+    function closeMenuIfOpen() {
+      if (window.innerWidth <= 768) {
+        document.getElementById('sidebar').classList.remove('open');
+      }
+    }
+  </script>
+</body>
+
+</html>

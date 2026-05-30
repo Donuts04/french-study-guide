@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Livre de Français</title>
+  <link rel="stylesheet" href="french_study_guide.css">
+</head>
+
+<body>
+
+  <button class="responsive-menu-btn" onclick="toggleMenu()">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </button>
+
+  <div class="app-container">
+    <aside class="sidebar" id="sidebar">
+      <h1>🇫🇷 Mon Livre</h1>
+
+      <a class="nav-item" href="french_study_guide.html">
+        <div class="nav-icon ch1-icon">1</div>
+        <span>Se présenter</span>
+      </a>
+      <a class="nav-item" href="nationalites_pays.html">
+        <div class="nav-icon ch2-icon">2</div>
+        <span>Nationalités & pays</span>
+      </a>
+      <a class="nav-item" href="grammaire.html">
+        <div class="nav-icon ch3-icon">3</div>
+        <span>Grammaire</span>
+      </a>
+      <a class="nav-item" href="nombres_dates.html">
+        <div class="nav-icon ch4-icon">4</div>
+        <span>Nombres & dates</span>
+      </a>
+      <a class="nav-item" href="classe_salutations.html">
+        <div class="nav-icon ch5-icon">5</div>
+        <span>Classe & salutations</span>
+      </a>
+      <a class="nav-item" href="questions_identite.html">
+        <div class="nav-icon ch6-icon">6</div>
+        <span>Questions & identité</span>
+      </a>
+      <a class="nav-item active" href="personnes.html">
+        <div class="nav-icon ch7-icon">7</div>
+        <span>Personnes</span>
+      </a>
+      <a class="nav-item" href="demandes_prix.html">
+        <div class="nav-icon ch8-icon">8</div>
+        <span>Demandes & prix</span>
+      </a>
+      <a class="nav-item" href="reves_etudes.html">
+        <div class="nav-icon ch9-icon">9</div>
+        <span>Rêves & études</span>
+      </a>
+      <a class="nav-item" href="worksheets.html">
+        <div class="nav-icon ch10-icon">10</div>
+        <span>Worksheets</span>
+      </a>
+    </aside>
+
+    <main class="main-content" onclick="closeMenuIfOpen()">
+      <section id="ch7" class="chapter-section active">
+        <div class="header-banner ch7-bg">
+          <h2>Les personnes (People)</h2>
+          <p>Chapitre 7 • Checklist 13</p>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Vocabulaire des personnes (People vocabulary)</h3>
+          <div class="grid-4">
+            <div class="mini-card"><div class="top">un bébé</div><div class="bottom">a baby</div></div>
+            <div class="mini-card"><div class="top">un enfant</div><div class="bottom">a child</div></div>
+            <div class="mini-card"><div class="top">un garçon</div><div class="bottom">a boy</div></div>
+            <div class="mini-card"><div class="top">une fille</div><div class="bottom">a girl</div></div>
+            <div class="mini-card"><div class="top">une jeune fille</div><div class="bottom">a young girl</div></div>
+            <div class="mini-card"><div class="top">un homme</div><div class="bottom">a man</div></div>
+            <div class="mini-card"><div class="top">une femme</div><div class="bottom">a woman</div></div>
+            <div class="mini-card"><div class="top">un jeune homme</div><div class="bottom">a young man</div></div>
+            <div class="mini-card"><div class="top">une jeune femme</div><div class="bottom">a young woman</div></div>
+            <div class="mini-card"><div class="top">une dame</div><div class="bottom">a lady</div></div>
+            <div class="mini-card"><div class="top">un monsieur</div><div class="bottom">a gentleman / sir</div></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('sidebar').classList.toggle('open');
+    }
+
+    function closeMenuIfOpen() {
+      if (window.innerWidth <= 768) {
+        document.getElementById('sidebar').classList.remove('open');
+      }
+    }
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Livre de Français</title>
+  <link rel="stylesheet" href="french_study_guide.css">
+</head>
+
+<body>
+
+  <button class="responsive-menu-btn" onclick="toggleMenu()">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </button>
+
+  <div class="app-container">
+    <aside class="sidebar" id="sidebar">
+      <h1>🇫🇷 Mon Livre</h1>
+
+      <a class="nav-item" href="french_study_guide.html">
+        <div class="nav-icon ch1-icon">1</div>
+        <span>Se présenter</span>
+      </a>
+      <a class="nav-item" href="nationalites_pays.html">
+        <div class="nav-icon ch2-icon">2</div>
+        <span>Nationalités & pays</span>
+      </a>
+      <a class="nav-item" href="grammaire.html">
+        <div class="nav-icon ch3-icon">3</div>
+        <span>Grammaire</span>
+      </a>
+      <a class="nav-item" href="nombres_dates.html">
+        <div class="nav-icon ch4-icon">4</div>
+        <span>Nombres & dates</span>
+      </a>
+      <a class="nav-item active" href="classe_salutations.html">
+        <div class="nav-icon ch5-icon">5</div>
+        <span>Classe & salutations</span>
+      </a>
+      <a class="nav-item" href="questions_identite.html">
+        <div class="nav-icon ch6-icon">6</div>
+        <span>Questions & identité</span>
+      </a>
+      <a class="nav-item" href="personnes.html">
+        <div class="nav-icon ch7-icon">7</div>
+        <span>Personnes</span>
+      </a>
+      <a class="nav-item" href="demandes_prix.html">
+        <div class="nav-icon ch8-icon">8</div>
+        <span>Demandes & prix</span>
+      </a>
+      <a class="nav-item" href="reves_etudes.html">
+        <div class="nav-icon ch9-icon">9</div>
+        <span>Rêves & études</span>
+      </a>
+      <a class="nav-item" href="worksheets.html">
+        <div class="nav-icon ch10-icon">10</div>
+        <span>Worksheets</span>
+      </a>
+    </aside>
+
+    <main class="main-content" onclick="closeMenuIfOpen()">
+      <section id="ch5" class="chapter-section active">
+        <div class="header-banner ch5-bg">
+          <h2>Communication en classe et salutations (Classroom communication and greetings)</h2>
+          <p>Chapitre 5 • Checklist 8, 9</p>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">La communication en classe (Classroom communication)</h3>
+          <ul class="item-list">
+            <li><span class="fr-text">Écoutez le dialogue.</span><span class="en-text">Listen to the dialogue.</span></li>
+            <li><span class="fr-text">Répétez, s'il vous plaît.</span><span class="en-text">Repeat, please.</span></li>
+            <li><span class="fr-text">Regardez la photo.</span><span class="en-text">Look at the photo.</span></li>
+            <li><span class="fr-text">Écrivez la réponse.</span><span class="en-text">Write the answer.</span></li>
+            <li><span class="fr-text">Cochez la bonne réponse.</span><span class="en-text">Tick the correct answer.</span></li>
+            <li><span class="fr-text">Soulignez les questions.</span><span class="en-text">Underline the questions.</span></li>
+            <li><span class="fr-text">Ouvrez le livre.</span><span class="en-text">Open the book.</span></li>
+            <li><span class="fr-text">Fermez votre livre.</span><span class="en-text">Close your book.</span></li>
+            <li><span class="fr-text">Travaillez en groupe.</span><span class="en-text">Work in groups.</span></li>
+            <li><span class="fr-text">Travaillez par deux.</span><span class="en-text">Work in pairs.</span></li>
+            <li><span class="fr-text">Parlez plus fort !</span><span class="en-text">Speak louder!</span></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Questions de l'étudiant (Student questions)</h3>
+          <ul class="item-list">
+            <li><span class="fr-text">Quelle est la différence entre tu et vous ?</span><span class="en-text">What is the difference between tu and vous?</span></li>
+            <li><span class="fr-text">Comment ça se prononce ?</span><span class="en-text">How is it pronounced?</span></li>
+            <li><span class="fr-text">Comment on dit house en français ?</span><span class="en-text">How do you say house in French?</span></li>
+            <li><span class="fr-text">Comment ça s'écrit ?</span><span class="en-text">How is it written?</span></li>
+            <li><span class="fr-text">Je ne comprends pas.</span><span class="en-text">I don't understand.</span></li>
+            <li><span class="fr-text">Je ne sais pas.</span><span class="en-text">I don't know.</span></li>
+            <li><span class="fr-text">C'est à quelle page ?</span><span class="en-text">What page is it on?</span></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Saluer / prendre congé (Greeting / saying goodbye)</h3>
+          <div class="grid-2">
+            <div class="mini-card"><div class="top">Informel</div><div class="bottom">Salut ! Tu vas bien ? Très bien, et toi ?</div></div>
+            <div class="mini-card"><div class="top">Formel</div><div class="bottom">Bonjour mademoiselle, vous allez bien ? Très bien, et vous ?</div></div>
+            <div class="mini-card"><div class="top">Prendre congé</div><div class="bottom">Au revoir. À bientôt. Bonne journée.</div></div>
+            <div class="mini-card"><div class="top">Répondre</div><div class="bottom">Ça va. Très bien. Merci.</div></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('sidebar').classList.toggle('open');
+    }
+
+    function closeMenuIfOpen() {
+      if (window.innerWidth <= 768) {
+        document.getElementById('sidebar').classList.remove('open');
+      }
+    }
+  </script>
+</body>
+
+</html>

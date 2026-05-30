@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Livre de Français</title>
+  <link rel="stylesheet" href="french_study_guide.css">
+</head>
+
+<body>
+
+  <button class="responsive-menu-btn" onclick="toggleMenu()">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </button>
+
+  <div class="app-container">
+    <aside class="sidebar" id="sidebar">
+      <h1>🇫🇷 Mon Livre</h1>
+
+      <a class="nav-item" href="french_study_guide.html">
+        <div class="nav-icon ch1-icon">1</div>
+        <span>Se présenter</span>
+      </a>
+      <a class="nav-item" href="nationalites_pays.html">
+        <div class="nav-icon ch2-icon">2</div>
+        <span>Nationalités & pays</span>
+      </a>
+      <a class="nav-item" href="grammaire.html">
+        <div class="nav-icon ch3-icon">3</div>
+        <span>Grammaire</span>
+      </a>
+      <a class="nav-item active" href="nombres_dates.html">
+        <div class="nav-icon ch4-icon">4</div>
+        <span>Nombres & dates</span>
+      </a>
+      <a class="nav-item" href="classe_salutations.html">
+        <div class="nav-icon ch5-icon">5</div>
+        <span>Classe & salutations</span>
+      </a>
+      <a class="nav-item" href="questions_identite.html">
+        <div class="nav-icon ch6-icon">6</div>
+        <span>Questions & identité</span>
+      </a>
+      <a class="nav-item" href="personnes.html">
+        <div class="nav-icon ch7-icon">7</div>
+        <span>Personnes</span>
+      </a>
+      <a class="nav-item" href="demandes_prix.html">
+        <div class="nav-icon ch8-icon">8</div>
+        <span>Demandes & prix</span>
+      </a>
+      <a class="nav-item" href="reves_etudes.html">
+        <div class="nav-icon ch9-icon">9</div>
+        <span>Rêves & études</span>
+      </a>
+      <a class="nav-item" href="worksheets.html">
+        <div class="nav-icon ch10-icon">10</div>
+        <span>Worksheets</span>
+      </a>
+    </aside>
+
+    <main class="main-content" onclick="closeMenuIfOpen()">
+      <section id="ch4" class="chapter-section active">
+        <div class="header-banner ch4-bg">
+          <h2>Nombres, jours et dates (Numbers, days and dates)</h2>
+          <p>Chapitre 4 • Checklist 7, 14, 15, 16</p>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Les nombres 0-16 (Numbers 0-16)</h3>
+          <p style="margin-bottom:1.5rem; color:var(--text-secondary);">Memorize these first. They are the base numbers used to build many bigger numbers.</p>
+          <div class="grid-4">
+            <div class="mini-card highlight"><div class="top">0</div><div class="bottom">zéro</div></div>
+            <div class="mini-card highlight"><div class="top">1</div><div class="bottom">un / une</div></div>
+            <div class="mini-card highlight"><div class="top">2</div><div class="bottom">deux</div></div>
+            <div class="mini-card highlight"><div class="top">3</div><div class="bottom">trois</div></div>
+            <div class="mini-card highlight"><div class="top">4</div><div class="bottom">quatre</div></div>
+            <div class="mini-card highlight"><div class="top">5</div><div class="bottom">cinq</div></div>
+            <div class="mini-card highlight"><div class="top">6</div><div class="bottom">six</div></div>
+            <div class="mini-card highlight"><div class="top">7</div><div class="bottom">sept</div></div>
+            <div class="mini-card highlight"><div class="top">8</div><div class="bottom">huit</div></div>
+            <div class="mini-card highlight"><div class="top">9</div><div class="bottom">neuf</div></div>
+            <div class="mini-card highlight"><div class="top">10</div><div class="bottom">dix</div></div>
+            <div class="mini-card highlight"><div class="top">11</div><div class="bottom">onze</div></div>
+            <div class="mini-card highlight"><div class="top">12</div><div class="bottom">douze</div></div>
+            <div class="mini-card highlight"><div class="top">13</div><div class="bottom">treize</div></div>
+            <div class="mini-card highlight"><div class="top">14</div><div class="bottom">quatorze</div></div>
+            <div class="mini-card highlight"><div class="top">15</div><div class="bottom">quinze</div></div>
+            <div class="mini-card highlight"><div class="top">16</div><div class="bottom">seize</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Les dizaines (The tens)</h3>
+          <p style="margin-bottom:1.5rem; color:var(--text-secondary);">Memorize the tens. Then combine them with smaller numbers.</p>
+          <div class="grid-3">
+            <div class="mini-card"><div class="top">10</div><div class="bottom">dix</div></div>
+            <div class="mini-card"><div class="top">20</div><div class="bottom">vingt</div></div>
+            <div class="mini-card"><div class="top">30</div><div class="bottom">trente</div></div>
+            <div class="mini-card"><div class="top">40</div><div class="bottom">quarante</div></div>
+            <div class="mini-card"><div class="top">50</div><div class="bottom">cinquante</div></div>
+            <div class="mini-card"><div class="top">60</div><div class="bottom">soixante</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">How to build 17-69</h3>
+          <div class="grid-2">
+            <div class="mini-card">
+              <div class="top">17, 18, 19</div>
+              <div class="bottom">10 + 7/8/9: dix-sept, dix-huit, dix-neuf</div>
+            </div>
+            <div class="mini-card">
+              <div class="top">21, 31, 41, 51, 61</div>
+              <div class="bottom">Use et un: vingt et un, trente et un, quarante et un...</div>
+            </div>
+            <div class="mini-card">
+              <div class="top">22-29, 32-39...</div>
+              <div class="bottom">Use a hyphen: vingt-deux, trente-cinq, quarante-neuf.</div>
+            </div>
+            <div class="mini-card">
+              <div class="top">60-69</div>
+              <div class="bottom">Same pattern: soixante et un, soixante-deux... soixante-neuf.</div>
+            </div>
+          </div>
+          <div class="class-note"><strong>Simple rule:</strong><span>For 20-69, say the ten first, then the extra number. Only numbers ending in 1 use <b>et un</b>.</span></div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3 class="section-title">17-29 examples</h3>
+            <ul class="item-list">
+              <li><span class="fr-text">17</span><span class="en-text">dix-sept</span></li>
+              <li><span class="fr-text">18</span><span class="en-text">dix-huit</span></li>
+              <li><span class="fr-text">19</span><span class="en-text">dix-neuf</span></li>
+              <li><span class="fr-text">20</span><span class="en-text">vingt</span></li>
+              <li><span class="fr-text">21</span><span class="en-text">vingt et un</span></li>
+              <li><span class="fr-text">22</span><span class="en-text">vingt-deux</span></li>
+              <li><span class="fr-text">29</span><span class="en-text">vingt-neuf</span></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 class="section-title">30-69 examples</h3>
+            <ul class="item-list">
+              <li><span class="fr-text">31</span><span class="en-text">trente et un</span></li>
+              <li><span class="fr-text">35</span><span class="en-text">trente-cinq</span></li>
+              <li><span class="fr-text">41</span><span class="en-text">quarante et un</span></li>
+              <li><span class="fr-text">49</span><span class="en-text">quarante-neuf</span></li>
+              <li><span class="fr-text">51</span><span class="en-text">cinquante et un</span></li>
+              <li><span class="fr-text">61</span><span class="en-text">soixante et un</span></li>
+              <li><span class="fr-text">69</span><span class="en-text">soixante-neuf</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Les moments de la journée (Parts of the day)</h3>
+          <ul class="item-list">
+            <li><span class="fr-text">Le matin, je vais à l'école.</span><span class="en-text">In the morning, I go to school.</span></li>
+            <li><span class="fr-text">L’après-midi, je mange.</span><span class="en-text">In the afternoon, I eat.</span></li>
+            <li><span class="fr-text">Le soir, je regarde la télé.</span><span class="en-text">In the evening, I watch TV.</span></li>
+            <li><span class="fr-text">La nuit, je dors.</span><span class="en-text">At night, I sleep.</span></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Les jours de la semaine (Days of the week)</h3>
+          <div class="grid-4">
+            <div class="mini-card"><div class="top">lundi</div><div class="bottom">Monday</div></div>
+            <div class="mini-card"><div class="top">mardi</div><div class="bottom">Tuesday</div></div>
+            <div class="mini-card"><div class="top">mercredi</div><div class="bottom">Wednesday</div></div>
+            <div class="mini-card"><div class="top">jeudi</div><div class="bottom">Thursday</div></div>
+            <div class="mini-card"><div class="top">vendredi</div><div class="bottom">Friday</div></div>
+            <div class="mini-card"><div class="top">samedi</div><div class="bottom">Saturday</div></div>
+            <div class="mini-card"><div class="top">dimanche</div><div class="bottom">Sunday</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Les mois de l'année (Months of the year)</h3>
+          <div class="month-strip">
+            <span>janvier</span><span>février</span><span>mars</span><span>avril</span><span>mai</span><span>juin</span>
+            <span>juillet</span><span>août</span><span>septembre</span><span>octobre</span><span>novembre</span><span>décembre</span>
+          </div>
+          <div class="class-note">
+            <strong>How to say your birthday:</strong>
+            <span>Use <b>né</b> if you are male and <b>née</b> if you are female: Je suis né le 18 mai. / Je suis née le 18 mai.</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('sidebar').classList.toggle('open');
+    }
+
+    function closeMenuIfOpen() {
+      if (window.innerWidth <= 768) {
+        document.getElementById('sidebar').classList.remove('open');
+      }
+    }
+  </script>
+</body>
+
+</html>
