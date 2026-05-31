@@ -213,6 +213,17 @@ h3.section-title {
   border-radius: 4px;
 }
 
+.subsection-title {
+  margin-top: 1.8rem;
+  margin-bottom: 1rem !important;
+  font-size: 1rem !important;
+  color: var(--text-secondary) !important;
+}
+
+.subsection-title:first-of-type {
+  margin-top: 0;
+}
+
 /* Lists */
 ul.item-list { list-style: none; }
 ul.item-list li {
